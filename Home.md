@@ -14,6 +14,6 @@ When allocating, the smallest free block top most of the heap is returned.<br />
 <br />
 The difficulty was to make the map re-enterable.
 Adding a free block to the map can cause an allocation, the opposite when removing.
-I got this done by caching releases in free blocks, and by
+I've made it by caching releases in free blocks, and by
 making allocations passive without moving anything in the map.<br />
 </p>
