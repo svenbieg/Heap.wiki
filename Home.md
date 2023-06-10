@@ -4,7 +4,7 @@ The usual heap-manager simply connects free blocks to a chain.<br />
 <br />
 <img src="https://github.com/svenbieg/Heap/assets/12587394/9ee4317e-0e3c-4156-bab5-098153f8a99d" /><br />
 <br />
-If there are many gaps, finding a block can take many iterations.<br />
+If there are many gaps, finding a free block can take many iterations.<br />
 <br />
 My manager uses <a href="https://github.com/svenbieg/Clusters">Clusters</a> to map gaps by size and by offset.<br />
 <br />
