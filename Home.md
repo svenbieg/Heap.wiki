@@ -16,6 +16,4 @@ The difficulty was to make the map re-enterable.
 Adding a free block to the map can cause an allocation, the opposite when removing.
 I got this done by caching releases in free blocks, and by
 making allocations passive without moving anything in the map.<br />
-<br />
-There is still an opportunity to move internal data-structures away from the end of the heap, but i don't need this by now.<br />
 </p>
