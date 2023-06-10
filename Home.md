@@ -12,7 +12,7 @@ My manager uses <a href="https://github.com/svenbieg/Clusters">Clusters</a> to m
 <br />
 When allocating, the smallest free block top most of the heap is returned.<br />
 <br />
-The difficulty was to make the map reentrant.<br />
+The difficulty was to make the map re-enterable.<br />
 Adding a free block to the map can cause an allocation, the opposite when removing.<br />
 I got this done by caching releases in free blocks, and<br />
 making allocations passive without moving anything in the map.<br /> 
