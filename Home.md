@@ -1,5 +1,3 @@
-# Heap
-
 <p>
 The usual heap-manager simply connects free blocks to a chain.
 If there are many gaps, finding a block can take a lot of time.<br />
