@@ -10,7 +10,7 @@ My manager uses <a href="https://github.com/svenbieg/Clusters">Clusters</a> to m
 <br />
 <img src="https://github.com/svenbieg/Heap/assets/12587394/790c421b-7795-490a-b8b0-4fde61498996" /><br />
 <br />
-When needing memory, the smallest free block top most of the heap is returned.<br />
+When allocating, the smallest free block top most of the heap is returned.<br />
 <br />
 The difficulty was to make the map reentrant.<br />
 Adding a free block to the map can cause an allocation, the opposite when removing.<br />
