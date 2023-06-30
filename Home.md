@@ -2,13 +2,13 @@
 <br />
 The usual heap-manager simply connects free blocks to a chain.<br />
 <br />
-<img src="https://github.com/svenbieg/Heap/assets/12587394/f774c460-4dbd-4032-b1c6-66995ed3b037" /><br />
+<img src="https://github.com/svenbieg/Heap/assets/12587394/c70d19fa-bdd7-4533-a72f-370b1c7095d8" /><br />
 <br />
 If there are many gaps, finding a free block can take many iterations.<br />
 <br />
 My manager uses <a href="https://github.com/svenbieg/Clusters">Clusters</a> to map gaps by size and by offset.<br />
 <br />
-<img src="https://github.com/svenbieg/Heap/assets/12587394/c09b244b-989c-4cfa-96dd-5843c279c75c" /><br />
+<img src="https://github.com/svenbieg/Heap/assets/12587394/20f9e75f-6bd3-4a2b-8b9d-996acca5416f" /><br />
 <br />
 When allocating, the smallest free block top most of the heap is returned.<br />
 <br />
