@@ -1,5 +1,6 @@
 <p>
-My memory-manager uses <a href="https://github.com/svenbieg/Clusters">Clusters</a> to map gaps by size.<br />
+My memory-manager uses <a href="https://github.com/svenbieg/Clusters">Clusters</a> to map gaps by size and by offset.<br />
+When allocating the smallest free block top most of the heap is returned.
 <br />
 <img src="https://github.com/svenbieg/Heap/assets/12587394/20f9e75f-6bd3-4a2b-8b9d-996acca5416f" /><br />
 <br />
