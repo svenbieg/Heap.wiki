@@ -1,7 +1,5 @@
 <p>
-I'm using
-<a href="https://github.com/svenbieg/Clusters">Clusters</a>
-to map gaps by size and by offset.<br />
+I've written this memory-manager for FreeRTOS.<br />
 Allocations and deletions are done in constant low time.<br />
 Fragmentation is no problem, the heap won't overflow.
 </p>
