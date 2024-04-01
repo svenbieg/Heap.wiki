@@ -61,7 +61,7 @@ When allocating from the map, the smallest gap top most of the heap is returned.
 </p>
 
 
-<img src="https://github.com/svenbieg/Heap/assets/12587394/dd2821f7-ae9e-4b59-8e35-1b9356f60992" /><br />
+<img src="https://github.com/svenbieg/Heap/assets/12587394/9ca68e75-27fc-406d-99a8-b9520d49a619.jpg" /><br />
 <a href="https://github.com/svenbieg/Clusters">https://github.com/svenbieg/Clusters</a>
 
 <br />
