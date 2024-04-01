@@ -60,7 +60,8 @@ Free blocks are sorted by size and by offset.<br />
 When allocating from the map, the smallest gap top most of the heap is returned.
 </p>
 
-<img src="https://user-images.githubusercontent.com/12587394/47256750-2e75a180-d485-11e8-8fe4-ad181f695690.jpg" style="" /><br />
+
+<img src="https://github.com/svenbieg/Heap/assets/12587394/dd2821f7-ae9e-4b59-8e35-1b9356f60992" /><br />
 <a href="https://github.com/svenbieg/Clusters">https://github.com/svenbieg/Clusters</a>
 
 <br />
