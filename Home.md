@@ -51,7 +51,7 @@ This is neccessary to combine free blocks next to each other.
 ```
 void heap_free(heap_handle_t heap, void* buf);
 ```
-The block is added to the map. If there are free blocks left or right of it, those get removed from the map and a combined block is added.
+The block is added to the map and marked free. If there are free blocks left or right of it, those get removed from the map and a combined block is added.
 </p>
 
 <br />
