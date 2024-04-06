@@ -1,5 +1,4 @@
 <p>
-I've written this memory-manager for FreeRTOS and Tesla.<br />
 Allocations and deletions are done in constant low time.<br />
 Fragmentation is no problem, the heap won't overflow.
 </p>
