@@ -1,6 +1,7 @@
+<h1>Heap</h1>
+
 <p>
-Allocations and deletions are done in constant low time.<br />
-Fragmentation is no problem, the heap won't overflow.
+Allocations and deletions are done in constant low time. Fragmentation is no problem, the heap won't overflow.
 </p>
 
 <h2>Creation</h2>
@@ -36,8 +37,7 @@ If there is a gap big enough, it is found in the map. Else a new heap_block is c
 <br />
 <img src="https://github.com/svenbieg/Heap/assets/12587394/81f9d9f1-5ee6-4bc7-b3ed-267eda4ee2d6.jpg" width="600" /><br />
 <br />
-The size and a flag if it is free are stored twice at the head and the foot.<br />
-This is neccessary to combine free blocks next to each other.
+The size and a flag if it is free are stored twice at the head and the foot. This is neccessary to combine free blocks next to each other.
 </p>
 
 <br />
@@ -67,16 +67,14 @@ When allocating from the map, the smallest gap top most of the heap is returned.
 <h2>Internal Allocation</h2>
 
 <p>
-Adding a free block to the map can cause an internal allocation, the opposite when removing.<br />
-I've made it by caching releases in free blocks, and by making allocations passive without moving anything in the map.
+Adding a free block to the map can cause an allocation, the opposite when removing. I've made it by caching releases in free blocks, and by making allocations passive without moving anything in the map.
 </p>
 
 <br />
 <h2>Implementation</h2>
 
 <p>
-I've spent my whole holidays on this memory-manager last year.<br />
-A few more days on the weekend and i think it is perfect now.<br />
+I've spent my whole holidays on this memory-manager last year. I still can't give You any guarantee on my code, but i think it is perfect now.<br />
 <br />
 Best regards,<br />
 <br />
