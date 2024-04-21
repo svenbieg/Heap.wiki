@@ -68,7 +68,8 @@ Adding a free block to the map can cause an allocation, the opposite when removi
 <h2>Implementation</h2>
 
 <p>
-I've spent my whole holidays on this memory-manager last year. I still can't give You any guarantee on my code, but i think it is perfect now.<br />
+I've spent my whole holidays on this memory-manager last year.<br />
+It is ready for certification.
 <br />
 Best regards,<br />
 <br />
