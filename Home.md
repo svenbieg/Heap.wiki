@@ -14,7 +14,7 @@ size_t free;
 size_t used;
 size_t size;
 size_t free_block;
-block_map_t map_free;
+size_t map_free;
 }heap_t;
 ```
 </p>
