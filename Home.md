@@ -1,6 +1,7 @@
 <h1>Heap</h1>
 
 <p>
+Free space is mapped by size and by offset, so the smallest free block top most of the heap is returned.
 Allocations and deletions are done in constant low time. Fragmentation is no problem, the heap won't overflow.
 </p>
 
