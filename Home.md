@@ -75,13 +75,4 @@ When allocating from the map, the smallest gap top most of the heap is returned.
 Adding a free block to the map can cause an allocation, the opposite when removing. I've made it by caching releases in free blocks, and by making allocations passive without moving anything in the map.
 </p>
 
-<br />
-<h2>Implementation</h2>
-
-<p>
-I've spent my whole holidays on this memory-manager last year, now it is ready for certification.<br />
 <br /><br />
-Best regards,<br />
-<br />
-Sven Bieg
-</p>
