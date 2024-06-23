@@ -1,10 +1,7 @@
 <h1>Heap</h1>
 
 <p>
-The heap is the <b>dynamic memory</b> of the application. It allows the user to <b>allocate</b> and <b>free</b> memory at runtime.<br />
-In application-development we have static memory, reserved at build-time and allocated when the application is started.<br />
-We also have a stack, which can grow and shrink but not be fragmented.<br />
-To support higher languages like C++ we need dynamic memory, that is the heap.
+The heap is the <b>dynamic memory</b> of the application. It allows the user to <b>allocate</b> and <b>free</b> memory at runtime.
 </p>
 
 <img src="https://github.com/svenbieg/Heap/assets/12587394/17045334-242d-482c-8649-7796725b581e" width="600" /><br />
