@@ -1,7 +1,7 @@
 <h1>Heap</h1>
 
 <p>
-The heap is the <b>dynamic memory</b> of the application. It allows the user to <b>allocate</b> and <b>free</b> memory at runtime.
+The heap is the dynamic memory of the application. It allows the user to allocate and free memory at runtime.
 </p>
 
 <img src="https://github.com/svenbieg/Heap/assets/12587394/17045334-242d-482c-8649-7796725b581e" width="600" /><br />
