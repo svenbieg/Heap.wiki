@@ -57,8 +57,7 @@ The block is added to the map and marked free. If there are free blocks left or 
 <h2>Map</h2>
 
 <p>
-Free blocks are sorted by size and by offset.<br />
-When allocating from the map, the smallest gap top most of the heap is returned.
+Free blocks are sorted by size and by offset.
 </p>
 
 
