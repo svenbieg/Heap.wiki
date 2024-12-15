@@ -11,7 +11,7 @@ The heap is the dynamic memory of the application. It allows the user to allocat
 <p>
 
 ```
-heap_handle_t heap_create(size_t offset, size_t size);
+heap_t* heap_create(size_t offset, size_t size);
 ```
 A small header get's stored right at the beginning:
 
@@ -33,7 +33,7 @@ size_t map_free;
 <p>
 
 ```
-void* heap_alloc(heap_handle_t heap, size_t size);
+void* heap_alloc(heap_t* heap, size_t size);
 ```
 If there is a gap big enough, it is found in the map. Else a new heap_block is created at the end of the heap.<br />
 <br />
@@ -48,7 +48,7 @@ The size and a flag if it is free are stored twice at the head and the foot. Thi
 <p>
 
 ```
-void heap_free(heap_handle_t heap, void* buf);
+void heap_free(heap_t* heap, void* buf);
 ```
 The block is added to the map and marked free. If there are free blocks left or right of it, those get removed from the map and a combined block is added.
 </p>
