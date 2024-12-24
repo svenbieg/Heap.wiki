@@ -68,7 +68,7 @@ Free blocks are sorted by size and by offset.
 <h2>Internal Allocation</h2>
 
 <p>
-Adding a free block to the map can cause an allocation, the opposite when removing. I've made it by caching releases in free blocks, and by making allocations passive without moving anything in the map.
+Adding a free block to the map can cause an allocation, the opposite when removing. I've made it by caching releases in free blocks, and making allocations passive without moving anything in the map.
 </p>
 
 <br /><br />
