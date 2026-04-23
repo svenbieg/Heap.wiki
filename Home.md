@@ -39,7 +39,8 @@ If there is a gap big enough, it is found in the map. Else a new heap_block is c
 <br />
 <img src="https://github.com/svenbieg/Heap/assets/12587394/81f9d9f1-5ee6-4bc7-b3ed-267eda4ee2d6.jpg" width="600" /><br />
 <br />
-The size and a flag if it is free are stored twice at the head and the foot. This is neccessary to combine free blocks next to each other.
+The size and a flag if it is free are stored twice at the head and the foot.<br />
+It is possible to combine blocks without the footer, i'm working on my <a href="https://github.com/svenbieg/Database">Database</a> at the moment.
 </p>
 
 <br />
